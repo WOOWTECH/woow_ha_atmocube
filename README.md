@@ -272,6 +272,10 @@ logger:
 
 ## Changelog
 
+### v1.1.2
+
+- **manifest.json passes hassfest**: the `homeassistant` key moved out (hassfest rejects it in a custom integration's manifest; `hacs.json` already declares the minimum Home Assistant version, 2026.5.1) and the keys are ordered domain, name, then alphabetical. No change in behaviour
+
 ### v1.1.0
 
 - **pymodbus 3.11.2 compatibility**: Migrated `slave` parameter to `device_id` in `read_input_registers()` calls, matching the pymodbus 3.11.2 API shipped with Home Assistant 2026.5.1

@@ -1,0 +1,18 @@
+{
+  "domain": "atmocube",
+  "mode": "add",
+  "entry": {
+    "title": "Atmocube (192.168.250.9)",
+    "unique_id": null,
+    "data": {
+      "host": "192.168.250.9",
+      "port": 502,
+      "slave_id": 1
+    }
+  },
+  "accept_states": [
+    "loaded",
+    "setup_retry"
+  ],
+  "settle_seconds": 20
+}
